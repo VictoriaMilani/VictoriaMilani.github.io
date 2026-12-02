@@ -13,6 +13,6 @@ social: true
 
 I am a Ph.D. candidate in Economics at the University of Georgia. My research focuses on **Health Economics** and **Applied Econometrics**, with a particular interest in how behavioral and policy-relevant factors affect health outcomes.
 
-I am currently developing my Job Market Paper on the effect of snacking on American children's diet quality and BMI. I am on the **2026–2027 academic job market**, with primary interest in HEOR consulting positions.
+I am currently developing my Job Market Paper on the effect of snacking on American children's diet quality and BMI. I am on the **2026–2027 academic job market**.
 
 **Quick links:** [CV (PDF)](/assets/pdf/Victoria_Lewaschiw_-_CV.pdf) · [Research](/research/) · [Teaching](/teaching/) · [Português](/pt/)
