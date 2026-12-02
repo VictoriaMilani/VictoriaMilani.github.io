@@ -8,7 +8,7 @@ nav_order: 3
 
 ## Job Market Paper
 
-**Small Bites, Big Effects? Snacking and Health in the U.S.**
+**Snacking, Children's Diet Quality and BMI: Causal Evidence from Bunching at Zero**
 *Job Market Paper*
 
 **Abstract**
